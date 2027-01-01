@@ -1,6 +1,6 @@
 {
-  "name": "Mon Lexique",
-  "short_name": "Lexique",
+  "name": "Lexique de Dune",
+  "short_name": "DUNE Universe",
   "description": "Lexique consultable hors ligne",
   "start_url": "./index.html",
   "display": "standalone",
